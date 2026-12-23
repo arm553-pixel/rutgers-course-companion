@@ -1,33 +1,47 @@
+
+# Maven and Spring Boot
 HELP.md
 target/
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
 
-### STS ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
+# Java compiled files
+*.class
+*.jar
+*.war
+*.nar
+*.ear
 
-### IntelliJ IDEA ###
-.idea
+# Logs
+*.log
+hs_err_pid*
+replay_pid*
+
+# IDE files
+.idea/
 *.iws
 *.iml
 *.ipr
-
-### NetBeans ###
+.classpath
+.project
+.settings/
+.factorypath
+.springBeans
+.sts4-cache
+.apt_generated
 /nbproject/private/
 /nbbuild/
 /dist/
 /nbdist/
 /.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
 
-### VS Code ###
+# VS Code
 .vscode/
+
+# Temporary files
+.mtj.tmp/
+*.ctxt
